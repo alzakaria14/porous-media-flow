@@ -463,6 +463,8 @@ This project uses the [MIT](./LICENSE) license.
 
 ## Support
 
-give me a star and a cup a coffee
+Give me a star ⭐ and a cup of coffee!
 
-![QRIS](ID2026630292384.jpeg)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://coffee.alfakarya.id/?source=porous-media-flow)
+
+
